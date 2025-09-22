@@ -47,7 +47,7 @@ const Cadastro = () => {
 
             if (response.status === 201) {
                 setMensagem('Cadastro realizado! Redirecionando para a página de verificação...');
-                // Redireciona para a verificação, passando o e-mail
+                // Redireciona para a verificação
                 setTimeout(() => navigate('/verificar-email', { state: { email: email } }), 2000);
             }
         } catch (error) {

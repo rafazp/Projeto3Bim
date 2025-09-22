@@ -22,7 +22,6 @@ export default function Pagamento({ cart, onClearCart }) {
     const [error, setError] = useState(null);
     const [isProcessing, setIsProcessing] = useState(false);
 
-    // Efeito para buscar os cartões do usuário
     useEffect(() => {
         const fetchCards = async () => {
             setLoadingCards(true);
@@ -86,7 +85,7 @@ export default function Pagamento({ cart, onClearCart }) {
                     </label>
                 </div>
 
-                {/* Seção para pagamento em Dinheiro */}
+                
                 {paymentMethod === 'cash' && (
                     <div className="payment-section">
                         <p>Você pagará R$ {amount.toFixed(2)} na entrega.</p>
@@ -96,7 +95,7 @@ export default function Pagamento({ cart, onClearCart }) {
                     </div>
                 )}
 
-                {/* Seção para pagamento com Cartão */}
+                
                 {paymentMethod === 'card' && (
                     <div className="payment-section">
                         {loadingCards ? (

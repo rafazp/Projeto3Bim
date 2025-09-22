@@ -10,7 +10,7 @@ const AdminRestaurantList = () => {
     const [loading, setLoading] = useState(true);
     const navigate = useNavigate();
 
-    // Função para buscar os restaurantes na API
+    // Função de busca dos restaurantes na API
     const fetchRestaurants = useCallback(async () => {
         setLoading(true);
         const { data } = await getRestaurants();

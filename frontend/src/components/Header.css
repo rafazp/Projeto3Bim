@@ -103,14 +103,13 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  /* Estilo para o círculo de fundo */
-  border: 1px solid rgba(255, 255, 255, 0.5); /* Borda sutil */
+ 
+  border: 1px solid rgba(255, 255, 255, 0.5); 
 }
 .cart-btn:hover {
     background-color: var(--light-hover-bg);
 }
 
-/* Novo estilo para o SVG */
 .cart-icon-svg {
     fill: var(--white-color);
     width: 28px;
@@ -118,21 +117,20 @@
     transition: fill 0.2s;
 }
 
-/* Estilo para o contador do carrinho */
 .cart-count {
     position: absolute;
-    top: 0px; /* Posição para ficar no canto superior direito */
+    top: 0px; 
     right: 0px;
-    background-color: white; /* Fundo branco */
-    color: var(--primary-color); /* Cor do texto laranja */
-    border-radius: 50%; /* Faz um círculo */
+    background-color: white; 
+    color: var(--primary-color); 
+    border-radius: 50%; 
     padding: 2px 6px;
     font-size: 0.75rem;
     font-weight: bold;
-    min-width: 18px; /* Garante que o círculo seja visível */
+    min-width: 18px; 
     text-align: center;
     line-height: 1.2;
-    transform: translate(50%, -50%); /* Ajuste fino da posição */
+    transform: translate(50%, -50%); 
 }
 
 /* NOME DO USUÁRIO */

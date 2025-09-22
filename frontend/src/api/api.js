@@ -73,7 +73,7 @@ export const updateProfile = (profileData) => handleRequest(() => api.put("/prof
 export const changePassword = (passwordData) => handleRequest(() => api.put("/change-password/", passwordData));
 
 // --------- Gerenciamento de Usuários (Admin) ---------
-// Garanta que estas linhas estejam no seu arquivo
+
 export const getUsers = () => handleRequest(() => api.get("/users/"));
 export const deleteUser = (userId) => handleRequest(() => api.delete(`/users/${userId}/`));
 export const toggleUserActive = (userId) => handleRequest(() => api.post(`/users/${userId}/toggle-active/`));

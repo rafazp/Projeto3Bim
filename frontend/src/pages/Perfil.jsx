@@ -4,7 +4,6 @@ import { useAuth } from '../context/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import './Perfil.css';
 
-// --- Componente do Modal de Senha ---
 const PasswordChangeModal = ({ onClose, onPasswordChanged }) => {
     const [passwords, setPasswords] = useState({
         old_password: '',

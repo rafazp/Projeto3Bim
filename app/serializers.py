@@ -8,9 +8,7 @@ from datetime import datetime
 from .models import Restaurant, Dish, Order, OrderItem, Profile, Card
 
 class ChangePasswordSerializer(serializers.Serializer):
-    """
-    Serializer para validar e processar a alteração de senha.
-    """
+
     old_password = serializers.CharField(required=True, write_only=True)
     new_password = serializers.CharField(required=True, write_only=True)
     confirm_new_password = serializers.CharField(required=True, write_only=True)

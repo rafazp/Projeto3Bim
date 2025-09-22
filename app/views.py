@@ -23,9 +23,7 @@ from .serializers import (
 User = get_user_model()
 
 class ChangePasswordView(generics.UpdateAPIView):
-    """
-    Endpoint para um usuário logado alterar sua própria senha.
-    """
+
     serializer_class = ChangePasswordSerializer
     permission_classes = [IsAuthenticated]
 
@@ -41,10 +39,7 @@ class ChangePasswordView(generics.UpdateAPIView):
 # ===================================================================
 
 class RegisterView(APIView):
-    """
-    Registra um novo usuário, o deixa inativo e envia um e-mail com 
-    um código de verificação para ativar a conta.
-    """
+
     permission_classes = [AllowAny]
 
     def post(self, request):

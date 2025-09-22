@@ -13,7 +13,7 @@ const RestaurantList = ({ searchTerm }) => {
       .catch(error => console.error('Erro ao buscar restaurantes!', error));
   }, []);
 
-  // Filtra os restaurantes de acordo com o termo digitado
+  
   const filteredRestaurants = restaurants.filter(restaurant =>
     restaurant.name.toLowerCase().includes(searchTerm.toLowerCase())
   );
